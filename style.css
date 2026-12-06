@@ -4,3 +4,39 @@
 @media(max-width:900px){.hero-grid{gap:25px}.hero h1{font-size:48px}.section-grid,.contact-grid{gap:50px}.skills-grid{grid-template-columns:repeat(3,1fr)}.skill-card{min-height:205px}.section{padding:90px 0}}
 @media(max-width:680px){.container{width:min(100% - 36px,520px)}.site-header{height:68px}.menu-toggle{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}.menu-toggle span{width:15px;height:1.5px;background:var(--text)}.nav-links{display:none;position:absolute;top:67px;left:0;right:0;padding:20px 24px 24px;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:18px}.nav-links.open{display:flex}.theme-toggle{align-self:flex-start}.hero{padding-top:72px;padding-bottom:75px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:30px}.hero h1{font-size:43px;letter-spacing:-2px}.hero-description{font-size:14px}.hero-meta{margin-top:35px;flex-wrap:wrap}.hero-visual{height:370px}.profile-card{width:310px}.visual-glow{width:270px;height:270px}.orbit{width:340px;height:340px}.orbit-two{width:390px;height:390px}.chip-one{left:0;top:55px}.chip-two{right:0;bottom:55px}.scroll-cue{display:none}.section{padding:75px 0}.section-grid,.contact-grid{grid-template-columns:1fr;gap:32px}.section-title{font-size:39px}.about-content .large-copy{font-size:18px}.section-heading{align-items:flex-start;flex-direction:column;gap:15px}.section-intro{max-width:330px}.skills-grid{grid-template-columns:repeat(2,1fr);gap:10px}.skill-card{padding:18px 14px;min-height:205px}.projects-grid{grid-template-columns:1fr}.project-art{height:205px}.contact-form{padding:22px}.footer-inner{flex-wrap:wrap;gap:14px}.footer-inner>span:nth-child(2){width:calc(100% - 110px);text-align:right}.back-top{margin-left:0}.copyright{margin-left:auto}}
 @media(max-width:380px){.hero h1{font-size:37px}.skills-grid{grid-template-columns:1fr 1fr}.skill-card p{font-size:10px}.internship-list{grid-template-columns:1fr}.email-link{font-size:12px}}
+/* Project links */
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.project-links a {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1px solid #d8dce5;
+  border-radius: 8px;
+  color: #252b3a;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.project-links a:hover {
+  background: #252b3a;
+  color: #ffffff;
+  border-color: #252b3a;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+  .project-links {
+    flex-direction: column;
+  }
+
+  .project-links a {
+    text-align: center;
+  }
+}
