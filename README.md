@@ -2,45 +2,92 @@
 
 A responsive personal portfolio website built for the Web Technology portfolio project.
 
-## Technologies
-- HTML5 — semantic page structure and contact form
-- CSS3 — separate stylesheet, selectors, hover effects, responsive layout and media queries
-- JavaScript — mobile navigation, dark mode, contact form validation/email handoff, active navigation
+**Student:** Ayush Limbachiya  
+**Roll Number:** 267132  
+**Degree:** B.Tech Computer Science & Engineering  
+**University:** JG University
 
-## Sections
-- Home / introduction
-- About and education
+## Live Portfolio
+
+[View My Portfolio](https://ayush-limbachiya.github.io/Ayush_Limbachiya_267132_Portfolio/)
+
+## Technologies Used
+
+- **HTML5** — Semantic page structure and contact form
+- **CSS3** — Responsive styling, hover effects, and media queries
+- **JavaScript** — Mobile navigation, dark mode, contact form validation, and active navigation
+
+## Portfolio Sections
+
+- Home / Introduction
+- About Me
+- Education
 - Skills
-- Education: B.Tech CSE at JG University; completed Diploma in Information Technology from Ganpat University
-- Skills: HTML, CSS, JavaScript, Python, Java, Node.js, React.js, and practical AI tool use/prompt writing
-- Two featured projects: Emergency SOS System and SentinelX
-- Contact form and profile links
+- Projects
+- Contact
 
-## Run locally
-1. Download and extract the project ZIP.
-2. Open the `Ayush_Limbachiya_Portfolio` folder.
-3. Double-click `index.html` to open it in a browser.
-4. Recommended: open the folder in Visual Studio Code and use the Live Server extension.
+## Education
+
+- **B.Tech CSE** — JG University (Currently pursuing)
+- **Diploma in Information Technology** — Ganpat University (Completed)
+
+## Skills
+
+- HTML, CSS, JavaScript
+- Python, Java
+- Node.js, React.js
+- AI tools and prompt writing
+
+## Featured Projects
+
+### 1. SentinelX
+
+A cybersecurity-focused platform exploring security tools and information in one place.
+
+- [Live Website](https://sentinelx-ayush.vercel.app/)
+- [GitHub Repository](https://github.com/ayush-limbachiya/SentinelX)
+
+### 2. AB Testing Platform
+
+A web development project focused on A/B testing and comparing variations to understand user behaviour.
+
+- [GitHub Repository](https://github.com/ayush-limbachiya/AB_Testing.)
+
+## Internships
+
+- **Marwadi Finance Limited** — Completed
+- **Kalash Enterprise** — Ongoing
+
+## Run Locally
+
+1. Download or clone this repository.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` in your browser.
+4. Alternatively, use the Live Server extension in VS Code.
 
 No build tools or package installation are required.
 
-## Contact form note
-The form validates the required fields and then opens the visitor's default email application using a `mailto:` link. It does not store or send messages to a server. A backend or form service would be needed for direct website submissions.
+## Contact
 
-## GitHub submission checklist
-1. Create a **public** repository. The assignment asks for the format `Name_RollNo_Portfolio`. Use your roll number: `Ayush_Limbachiya_267132_Portfolio`.
-2. Upload all project files and folders.
-3. Make at least five meaningful commits. Suggested sequence:
-   - `Added portfolio HTML structure`
-   - `Created responsive CSS styling`
-   - `Added mobile navigation`
-   - `Added dark mode and contact form validation`
-   - `Added README and project assets`
-4. Enable GitHub Pages if you want a live website.
-5. Add your repository URL and (if enabled) live website URL to your assignment PDF.
+- **Email:** ayushlimbachiya978@gmail.com
+- **GitHub:** https://github.com/ayush-limbachiya
 
-## Before submitting
-- Confirm your roll number for the repository name.
-- Add real screenshots of your running website to this README if your faculty expects the screenshot mentioned in the guidelines.
-- Update project descriptions with the exact features you implemented. Do not claim features that are not present.
-- Test the site on both mobile and laptop screen sizes.
+## Contact Form Note
+
+The contact form validates the required fields and opens the visitor's default email application using a `mailto:` link. It does not store or send messages to a server.
+
+## GitHub Submission Checklist
+
+- Public GitHub repository
+- HTML, CSS, and JavaScript files
+- README documentation
+- At least five meaningful commits
+- GitHub Pages deployment
+- Repository and live website links included in the assignment submission
+
+## Before Submitting
+
+- Test the portfolio on laptop and mobile screen sizes.
+- Check that all project links work.
+- Add actual website screenshots if required by the faculty.
+- Ensure all project descriptions accurately represent implemented features.
