@@ -1,178 +1,211 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Ayush Limbachiya, B.Tech Computer Science and Engineering student at JG University.">
-  <title>Ayush Limbachiya | Portfolio</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Ayush Limbachiya home"><span class="brand-mark">A</span><span>Ayush<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      <div class="nav-links" id="navLinks">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#contact" class="nav-link">Contact</a>
-        <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Toggle theme">☾</button>
-      </div>
-    </nav>
-  </header>
+<html lang="en"><head><meta charset="utf-8">
+<title>Ayush Limbachiya</title>
+<meta name="claude:search" content="Personal portfolio website of Ayush Limbachiya, a full-stack developer and computer engineering student. Visitors read about three projects and try them on the page: a diagnostic centre system by role, a link safety checker and an A/B testing simulator. Clean company look in navy, white and blue, with animated app windows in the hero.">
+<meta name="description" content="Ayush Limbachiya, full-stack developer and computer engineering student. Django, PostgreSQL, FastAPI and React.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap">
+<style>
+/* Clean company look: navy, white, cobalt; coral only for warnings. One palette in every theme. */
+:root{--madder:#1d4ed8;--deep:#0b1f4b;--rose:#fff;--blush:#e4ecff;--gold:#ff7d5c;--ink:#0b1f4b;--soft:#46557a;--serif:"Red Hat Display","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;color-scheme:light;background:var(--rose);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.3vw,58px)}h3{font-size:22px;line-height:1.2}p{margin:0;max-width:62ch}a{color:inherit}
+.band{overflow-x:clip;padding:clamp(64px,9vw,132px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1.5px solid currentColor;border-radius:10px;background:none;color:inherit;font:600 16px "Red Hat Text",sans-serif;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:none}.gold{background:#fff;border-color:#fff;color:var(--deep)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.light :focus-visible{outline-color:var(--madder)}
+.row{display:flex;flex-wrap:wrap;gap:12px}.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 6vw;align-items:end;margin-bottom:clamp(32px,5vw,64px)}
+.lead{font-size:clamp(18px,1.6vw,21px)}.note{font-size:15px;opacity:.9}
+.strip{background:var(--blush);color:var(--deep);overflow:clip}.strip div{display:flex;width:max-content;animation:run 38s linear infinite}.strip:hover div{animation-play-state:paused}.strip span{padding:22px 34px;font:700 19px var(--serif)}
+@supports(animation-timeline:view()){h2{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 100%}}
+@keyframes run{to{transform:translateX(-50%)}}@keyframes rise{from{transform:translateX(28px)}to{transform:none}}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
 
-  <main>
-    <section class="hero section" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> B.Tech CSE Student · JG University</p>
-          <h1>Hi, I'm <span class="accent-text">Ayush Limbachiya.</span><br>Building ideas into <span class="serif-italic">digital experiences.</span></h1>
-          <p class="hero-description">I'm a Computer Science and Engineering student with a Diploma in Information Technology. I build web experiences, explore software development and use AI tools thoughtfully to turn ideas into practical solutions.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="#contact">Get in touch</a>
-          </div>
-          <div class="hero-meta"><span>Currently learning</span><span class="meta-line"></span><strong>Web Development · Programming</strong></div>
-        </div>
-        <div class="hero-visual" aria-label="Decorative portfolio graphic">
-          <div class="visual-glow"></div>
-          <div class="profile-card">
-            <div class="profile-top"><span class="tiny-label">PERSONAL PORTFOLIO</span><span class="availability">● AVAILABLE TO CONNECT</span></div>
-            <div class="avatar">AL</div>
-            <h2>Ayush Limbachiya</h2>
-            <p>Computer Science & Engineering</p>
-            <div class="card-divider"></div>
-            <div class="profile-stats"><div><strong>07+</strong><span>Tech skills</span></div><div><strong>02</strong><span>Featured projects</span></div><div><strong>02</strong><span>Internships</span></div></div>
-            <div class="code-decoration"><span>01</span> &lt;build /&gt; <span class="code-cursor">_</span></div>
-          </div>
-          <span class="floating-chip chip-one">HTML · CSS</span>
-          <span class="floating-chip chip-two">JavaScript</span>
-          <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
-        </div>
-      </div>
-      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
-    </section>
+<style>
+.hero{position:relative;background:radial-gradient(90% 90% at 85% 20%,#1c3f96,#0b1f4b 70%);color:#fff;min-height:min(100svh,900px);display:flex;flex-direction:column;overflow:clip}
+nav{display:flex;flex-wrap:wrap;gap:0 28px;padding:16px max(5vw,18px);border-bottom:1px solid #ffffff26}nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.top{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:20px 4vw;align-items:center;width:100%;max-width:1400px;margin:auto;padding:36px max(5vw,18px)}
+.say{display:flex;flex-direction:column;gap:24px}h1{font-size:clamp(40px,6vw,88px);line-height:1}h1 span{display:block;overflow:clip;padding-bottom:.18em;margin-bottom:-.18em}h1 b{display:block;font-weight:inherit;animation:up 1s cubic-bezier(.16,1,.3,1) both}h1 span+span b{animation-delay:.1s}
+@keyframes up{from{transform:translateY(118%)}}
+.scene{perspective:1500px;height:clamp(400px,46vw,620px);position:relative}.tilt{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(calc(7deg - var(--y,0)*7deg)) rotateY(calc(-15deg + var(--x,0)*12deg));transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.win{position:absolute;border-radius:16px;background:#fff;color:var(--ink);box-shadow:0 40px 70px -24px #030b2199;padding:18px 20px;font-size:15px;line-height:1.35}.win>b{display:block;font:700 18px var(--serif);margin-bottom:8px}
+.w1{left:4%;top:4%;width:76%;transform:translateZ(0);animation:f1 1.1s cubic-bezier(.16,1,.3,1) both}.w2{right:0;top:45%;width:48%;transform:translateZ(90px);background:#071536;color:#fff;animation:f2 1.1s .12s cubic-bezier(.16,1,.3,1) both}.w3{left:9%;bottom:0;width:56%;transform:translateZ(150px);animation:f3 1.1s .24s cubic-bezier(.16,1,.3,1) both}
+@keyframes f1{from{transform:translate3d(120px,80px,-300px)}}@keyframes f2{from{transform:translate3d(220px,60px,300px)}}@keyframes f3{from{transform:translate3d(-60px,220px,380px)}}
+.w1 p{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid #0b1f4b1f;max-width:none}.w1 p i{font-style:normal;font-weight:600;color:var(--madder);white-space:nowrap}
+.gauge{display:flex;align-items:center;gap:14px}.gauge svg{width:44%;max-width:104px;flex:none}.gauge circle{fill:none;stroke-width:9;stroke:#ffffff26}.gauge circle+circle{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:54 100;animation:dash 1.6s .7s cubic-bezier(.16,1,.3,1) both}.gauge text{fill:#fff;font:800 30px var(--serif);text-anchor:middle}
+@keyframes dash{from{stroke-dasharray:0 100}}.w3 svg{display:block;width:100%}.w3 path{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation:line 2s .8s ease-out both}@keyframes line{from{stroke-dashoffset:1}}
+.key{display:flex;gap:16px;font-weight:600}.key span+span{color:var(--madder)}
+@media(max-width:860px){.win{padding:12px 13px;font-size:13px}.win>b{font-size:15px}.w1 p{padding:8px 0}.w1{width:92%;left:0}.w1 p:nth-of-type(4){display:none}.gauge{gap:8px}}
+@media(max-width:640px){.top{grid-template-columns:minmax(0,1fr)}.scene{height:400px}.w2{top:47%}.w3{left:15%;width:52%;bottom:2%}nav{gap:0 18px}}
+</style>
+<header class="hero" id="top">
+<nav aria-label="Main"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#path">Experience</a><a href="#contact">Contact</a></nav>
+<div class="top"><div class="say"><h1><span><b>Ayush</b></span><span><b>Limbachiya</b></span></h1>
+<p class="lead">Full-stack developer and computer engineering student. Right now I’m building the software that runs a diagnostic centre, at Kalash Enterprise.</p>
+<div class="row"><a class="btn gold" href="#work">See the work</a><a class="btn" href="#contact">Get in touch</a></div></div>
+<div class="scene" id="scene" role="img" aria-label="Three of my projects as app windows: diagnostic centre bookings, a link risk score and an A/B test chart, with sample data"><div class="tilt" id="tilt">
+<div class="win w1"><b>HMS bookings</b><p>Ultrasound, abdomen<i>09:30</i></p><p>Full blood count<i>10:00</i></p><p>Consultation<i>10:45</i></p><p>Chest X-ray<i>11:15</i></p></div>
+<div class="win w2"><b>SentinelX</b><div class="gauge"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" pathLength="100"/><circle cx="50" cy="50" r="42" pathLength="100" transform="rotate(-90 50 50)"/><text x="50" y="61">54</text></svg><span>Suspicious link</span></div></div>
+<div class="win w3"><b>A/B test</b><svg viewBox="0 0 300 96" aria-hidden="true"><path pathLength="1" stroke="#9aa6c2" d="M4 84C40 70 60 74 96 62S160 60 196 50 260 48 296 40"/><path pathLength="1" stroke="#1d4ed8" d="M4 86C40 76 64 62 100 50S160 42 200 26 262 18 296 8"/></svg><div class="key"><span>Variant A</span><span>Variant B</span></div></div>
+</div></div></div>
+</header>
+<div class="strip" aria-hidden="true"><div id="tech"></div></div>
 
-    <section class="section about-section" id="about">
-      <div class="container section-grid">
-        <div><p class="section-kicker">01 / ABOUT ME</p><h2 class="section-title">Curious mind.<br><span class="muted-title">Practical builder.</span></h2></div>
-        <div class="about-content">
-          <p class="large-copy">I'm Ayush, a B.Tech Computer Science and Engineering student at JG University.</p>
-          <p>I enjoy learning how technology works and applying that knowledge through projects. My current focus is strengthening my programming fundamentals and building clean, user-friendly web experiences.</p>
-          <p>I'm always looking to learn, collaborate and take on opportunities that help me grow as a developer.</p>
-          <div class="education-card"><div class="education-icon">✳</div><div><strong>B.Tech — Computer Science & Engineering</strong><span>JG University · Currently pursuing</span></div><span class="education-tag">CURRENT</span></div>
-          <div class="education-card"><div class="education-icon">✦</div><div><strong>Diploma — Information Technology</strong><span>Ganpat University · Completed</span></div><span class="education-tag">COMPLETED</span></div>
-          <div class="internship-list">
-            <div class="internship-row"><span class="internship-bullet"></span><div><strong>Marwadi Finance Limited</strong><span>Internship · Completed</span></div></div>
-            <div class="internship-row"><span class="internship-bullet"></span><div><strong>Kalash Enterprise</strong><span>Internship · Ongoing</span></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section skills-section" id="skills">
-      <div class="container">
-        <div class="section-heading"><div><p class="section-kicker">02 / WHAT I WORK WITH</p><h2 class="section-title">Skills & <span class="muted-title">tools.</span></h2></div><p class="section-intro">A growing toolkit for turning concepts into working projects.</p></div>
-        <div class="skills-grid">
-          <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon html-icon">5</div><h3>HTML</h3><p>Structuring accessible, meaningful web pages.</p><span class="skill-type">WEB STRUCTURE</span></article>
-          <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon css-icon">✳</div><h3>CSS</h3><p>Styling layouts and responsive interfaces.</p><span class="skill-type">WEB DESIGN</span></article>
-          <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon js-icon">JS</div><h3>JavaScript</h3><p>Adding interaction and dynamic behaviour.</p><span class="skill-type">INTERACTIVITY</span></article>
-          <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon python-icon">Py</div><h3>Python</h3><p>Programming fundamentals and problem solving.</p><span class="skill-type">PROGRAMMING</span></article>
-          <article class="skill-card"><span class="skill-number">05</span><div class="skill-icon java-icon">J</div><h3>Java</h3><p>Object-oriented programming fundamentals.</p><span class="skill-type">PROGRAMMING</span></article>
-          <article class="skill-card"><span class="skill-number">06</span><div class="skill-icon js-icon">N</div><h3>Node.js</h3><p>Building server-side applications with JavaScript.</p><span class="skill-type">BACKEND</span></article>
-          <article class="skill-card"><span class="skill-number">07</span><div class="skill-icon python-icon">R</div><h3>React.js</h3><p>Creating component-based user interfaces.</p><span class="skill-type">FRONTEND</span></article>
-          <article class="skill-card"><span class="skill-number">08</span><div class="skill-icon css-icon">AI</div><h3>AI Tools & Prompting</h3><p>Writing effective prompts and using AI tools for practical workflows.</p><span class="skill-type">AI PRODUCTIVITY</span></article>
-        </div>
-      </div>
-    </section>
+<style>
+.hms{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 6vw;align-items:start}.facts{list-style:none;margin:0;padding:0}.facts li{padding:18px 0;border-top:1px solid #0b1f4b33}.facts b{display:block;font:700 20px/1.25 var(--serif);margin-bottom:4px}
+.app{background:#fff;border-radius:18px;overflow:clip;box-shadow:0 40px 80px -40px #0b1f4b66}.tabs{display:flex;gap:4px;padding:10px;background:var(--deep)}.tabs button{flex:1;min-height:44px;border:0;border-radius:10px;background:none;color:var(--blush);font:600 15px "Red Hat Text",sans-serif;cursor:pointer}.tabs button[aria-selected=true]{background:var(--rose);color:var(--ink)}
+.screen{padding:clamp(18px,2.6vw,32px);min-height:430px}.sign{display:flex;flex-wrap:wrap;gap:2px 10px;padding:12px 16px;border:1px solid #0b1f4b33;border-radius:10px;margin-bottom:24px;font-size:15px}.sign span{color:var(--soft)}
+.visit{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding:14px 0;border-top:1px solid #0b1f4b1f;animation:in .45s both cubic-bezier(.16,1,.3,1)}.visit div{flex:1 1 170px}.visit b{display:block;font-weight:600}.visit small{font-size:15px;color:var(--soft)}.visit button{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--madder);background:none;color:var(--madder);font:600 14px "Red Hat Text",sans-serif;cursor:pointer}.visit.off b{text-decoration:line-through}.screen h3{margin-bottom:12px}
+@keyframes in{from{transform:translateY(14px)}}
+.stack{font-weight:600;margin-top:22px}
+@media(max-width:860px){.hms{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section class="band light" id="work"><div class="in">
+<div class="head"><h2>One system for a whole diagnostic centre</h2><p class="lead">HMS is management software for a diagnostic centre in Sierra Leone. It covers patients, appointments, tests and staff, and each person sees only what their role allows. I’m building it at Kalash Enterprise.</p></div>
+<div class="hms"><div><ul class="facts">
+<li><b>Access by role</b>What you can open and change depends on who you are, so patient records stay with the people who need them.</li>
+<li><b>Two ways to sign in</b>Patients use their email. Staff use a username. The Patient ID stays on hospital records and is never a login.</li>
+<li><b>Built for the front desk</b>Reception can cancel a test or a consultation without calling anyone else. Prices are in Leones.</li>
+<li><b>Coming next</b>Online payments, and a catalogue of about 400 tests sorted by category.</li></ul>
+<p class="stack">Python, Django, PostgreSQL</p></div>
+<div><div class="app"><div class="tabs" role="tablist" aria-label="View as" id="roles"></div><div class="screen" id="screen" role="tabpanel" aria-live="polite"></div></div>
+<p class="note" style="margin-top:14px">Simplified illustration with made-up patients and prices. Switch roles to see the view change.</p></div></div>
+</div></section>
 
-    <section class="section projects-section" id="projects">
-  <div class="container">
-    <div class="section-heading">
-      <div>
-        <p class="section-kicker">03 / SELECTED WORK</p>
-        <h2 class="section-title">Projects with <span class="muted-title">purpose.</span></h2>
-      </div>
-      <p class="section-intro">A selection of projects I'm developing and learning from.</p>
-    </div>
+<style>
+.sx{background:var(--deep);color:var(--rose)}.check{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 6vw}
+.check form{display:flex;gap:10px;border-bottom:2px solid #9db9ff;padding-bottom:10px}.check input{flex:1;border:0;background:none;color:inherit;font:700 clamp(17px,2vw,24px) "Red Hat Text",sans-serif;min-height:52px;outline-offset:6px}
+label{display:block;font-weight:600;margin-bottom:6px}.try{margin:16px 0 34px}.try button{min-height:44px;padding:0 16px;border:1px solid #e4ecff66;border-radius:99px;background:none;color:var(--blush);font:500 14px "Red Hat Text",sans-serif;cursor:pointer}.try button:hover{background:#ffffff14}
+.score{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px}.score b{font:700 clamp(72px,10vw,136px)/1 var(--serif);color:var(--gold);font-variant-numeric:lining-nums tabular-nums}.score span{font:700 26px/1.2 var(--serif)}
+.meter{height:6px;background:#ffffff22;margin:14px 0 18px}.meter i{display:block;height:100%;width:0;background:var(--gold);transition:width .7s cubic-bezier(.16,1,.3,1)}#flags{margin:0;padding:0;list-style:none;min-height:130px}#flags+*,.check .note{margin-top:14px}#flags li{padding:9px 0;border-bottom:1px solid #ffffff22}
+.sx .facts li{border-color:#ffffff33}.sx .row{margin-top:26px}@media(max-width:860px){.check{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sx"><div class="in">
+<div class="head"><h2>Paste a link. See what looks wrong.</h2><p class="lead">SentinelX is a threat investigation dashboard. This is its real link-checking logic, running in your browser.</p></div>
+<div class="check"><div><label for="url">Link to check</label><form id="sxf"><input id="url" type="text" inputmode="url" autocomplete="off" spellcheck="false" maxlength="600" value="http://192.168.4.20/secure/login?account=verify"><button class="btn gold">Check</button></form>
+<div class="row try" id="try"></div>
+<div aria-live="polite"><div class="score"><b id="risk">0</b><span id="verdict"></span></div><div class="meter"><i id="bar"></i></div><ul id="flags"></ul></div>
+<p class="note">Rule-based screening only, so a clean result does not prove a link is safe. Your link is not sent anywhere.</p></div>
+<div><ul class="facts"><li><b>More than links</b>The full app also checks IP addresses, domains, file hashes and raw email headers, with optional VirusTotal lookups.</li>
+<li><b>Private by design</b>Uploaded files are hashed in memory and never stored. Each user’s scan history is their own.</li>
+<li><b>Proper accounts</b>JWT sign-in, scrypt-hashed passwords and single-use reset links that expire after 30 minutes.</li></ul>
+<p class="stack">React, Tailwind CSS, FastAPI, SQLAlchemy, SQLite or PostgreSQL</p>
+<div class="row"><a class="btn" href="https://sentinelx-ayush.vercel.app/" target="_blank" rel="noopener">Open the app</a><a class="btn" href="https://github.com/ayush-limbachiya/SentinelX" target="_blank" rel="noopener">Read the code</a></div></div></div>
+</div></section>
 
-    <div class="projects-grid">
-      <article class="project-card project-sentinel">
-        <div class="project-art sentinel-art">
-          <div class="sentinel-orb"><span>⌁</span></div>
-          <div class="sentinel-grid"></div>
-          <span class="art-caption">SECURITY · MONITORING · INSIGHT</span>
-          <span class="sentinel-label">SENTINEL<span>X</span></span>
-        </div>
-        <div class="project-info">
-          <div class="project-topline">
-            <span>01 / CYBERSECURITY</span>
-            <span class="project-status">FEATURED PROJECT</span>
-          </div>
-          <h3>SentinelX</h3>
-          <p>A cybersecurity-focused platform exploring security tools and information in one place.</p>
-          <div class="tag-list">
-            <span>Cybersecurity</span>
-            <span>React</span>
-            <span>FastAPI</span>
-          </div>
-          <div class="project-links">
-            <a href="https://sentinelx-ayush.vercel.app/" target="_blank" rel="noopener noreferrer">Live Website ↗</a>
-            <a href="https://github.com/ayush-limbachiya/SentinelX" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
-          </div>
-        </div>
-      </article>
+<style>
+.ab{background:var(--blush)}.sim{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 6vw;align-items:center}
+#dots{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:clamp(3px,.6vw,8px)}#dots i{aspect-ratio:1;border-radius:50%;background:#0b1f4b1f;transition:background .3s,transform .4s cubic-bezier(.3,1.8,.5,1)}#dots .hit{background:#e2411b;transform:scale(1.15)}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:26px 0}.res b{display:block;font:700 clamp(46px,6vw,84px)/1 var(--serif);font-variant-numeric:lining-nums}.res div:first-child b{color:#c93312}
+.day{font-weight:600;margin-top:14px}@media(max-width:860px){.sim{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band light ab"><div class="in">
+<div class="head"><h2>Why peeking at an A/B test fools you</h2><p class="lead">My A/B testing platform assigns users, logs events and does the statistics. One of its simulations shows a mistake many teams make.</p></div>
+<div class="sim"><div><div id="dots" role="img" aria-label="400 simulated experiments; those wrongly called a winner are marked"></div><p class="day" id="day"></p></div>
+<div><p>Each dot is an experiment where A and B are <strong>identical</strong>, so any “winner” is a false alarm. A dot turns red the first day its result looks significant.</p>
+<div class="res"><div><b id="peek"></b>false alarms if you check every day</div><div><b id="once"></b>if you check once, on day 14</div></div>
+<div class="row"><button class="btn" id="run">Run 400 more</button><a class="btn" href="https://github.com/ayush-limbachiya/AB_Testing." target="_blank" rel="noopener">Read the code</a></div>
+<p style="margin-top:26px">It also covers z-tests, confidence intervals, sample-size planning and Bonferroni-corrected comparisons across several variants.</p>
+<p class="stack">Python, Streamlit, SQLite, pandas, SciPy</p></div></div>
+</div></section>
 
-      <article class="project-card">
-        <div class="project-art">
-          <span class="art-caption">EXPERIMENTATION · ANALYTICS</span>
-          <span class="sentinel-label">A/B TESTING</span>
-        </div>
-        <div class="project-info">
-          <div class="project-topline">
-            <span>02 / WEB DEVELOPMENT</span>
-            <span class="project-status">FEATURED PROJECT</span>
-          </div>
-          <h3>AB Testing Platform</h3>
-          <p>A platform project focused on A/B testing and comparing variations to understand user behaviour.</p>
-          <div class="tag-list">
-            <span>Web Development</span>
-            <span>Testing</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/ayush-limbachiya/AB_Testing." target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
+<style>
+.pick{margin-bottom:28px}.pick button{min-height:46px;padding:0 20px;border-radius:10px;border:1.5px solid #0b1f4b40;background:#fff;color:var(--ink);font:600 16px "Red Hat Text",sans-serif;cursor:pointer;transition:background .25s,color .25s}.pick button:hover{background:var(--blush)}.pick button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.group{background:var(--blush);border-radius:18px;padding:26px 24px}.group svg{width:40px;height:40px;display:block;margin-bottom:18px;fill:none;stroke:var(--madder);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.group h3{margin-bottom:14px}
+.group ul{list-style:none;margin:0;padding:0}.group li{padding:11px 0;border-top:1px solid #0b1f4b24;transition:opacity .35s,transform .45s cubic-bezier(.16,1,.3,1)}.group li b{display:block;font-weight:600;font-size:18px;line-height:1.35}.group li small{display:block;font-size:15px;line-height:1.4;color:var(--soft)}.group li.no{opacity:.28}.group li.yes{transform:translateX(6px)}.group li.yes b{color:var(--madder)}
+.also{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 6vw;margin-top:44px}.also h3{margin-bottom:6px}
+@media(max-width:1000px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.groups,.also{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band light" id="skills"><div class="in">
+<div class="head"><h2>Skills I use in real projects</h2><p class="lead">Pick a project to see what went into it.</p></div>
+<div class="row pick" id="pick" role="group" aria-label="Filter skills by project"></div>
+<div class="groups" id="sk"></div>
+<div class="also"><div><h3>Also know</h3><p>Java, C++, Node.js, object-oriented programming, data structures, and working with AI tools and prompts.</p></div><div><h3>Exploring</h3><p>Cyber security, ethical hacking with Kali Linux, and cloud computing.</p></div></div>
+</div></section>
 
-    <section class="contact-section section" id="contact">
-      <div class="container contact-grid">
-        <div><p class="section-kicker">04 / LET'S CONNECT</p><h2 class="section-title">Have an idea?<br><span class="muted-title">Let's talk.</span></h2><p class="contact-copy">Whether it's a project, collaboration or opportunity to learn together, feel free to reach out.</p>
-          <a class="email-link" href="mailto:ayushlimbachiya978@gmail.com">ayushlimbachiya978@gmail.com <span>↗</span></a>
-          <a class="github-link" href="https://github.com/ayush-limbachiya" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
-        </div>
-        <form class="contact-form" id="contactForm">
-          <div class="form-heading"><span>CONTACT FORM</span><span class="form-index">01 — 03</span></div>
-          <label for="visitorName">Your name</label><input id="visitorName" name="name" type="text" placeholder="Enter your name" required>
-          <label for="visitorEmail">Email address</label><input id="visitorEmail" name="email" type="email" placeholder="you@example.com" required>
-          <label for="visitorMessage">Your message</label><textarea id="visitorMessage" name="message" rows="4" placeholder="Tell me a little about it..." required></textarea>
-          <button class="button button-primary submit-button" type="submit">Send message <span>↗</span></button>
-          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite">This form opens your email app to send the message.</p>
-        </form>
-      </div>
-    </section>
-  </main>
+<style>
+.path{background:var(--deep);color:var(--rose)}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 6vw}.cols h3{color:#9db9ff;margin-bottom:14px}.cols .facts li{border-color:#ffffff33}@media(max-width:700px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band path" id="path"><div class="in"><h2 style="margin-bottom:clamp(32px,5vw,64px)">Learning it, then shipping it</h2>
+<div class="cols"><div><h3>Experience</h3><ul class="facts"><li><b>Kalash Enterprise</b>Internship, ongoing. Building the HMS diagnostic centre software.</li><li><b>Marwadi Finance Limited</b>Internship, completed.</li></ul></div>
+<div><h3>Education</h3><ul class="facts"><li><b>B.Tech, Computer Science and Engineering</b>JG University, in progress.</li><li><b>Diploma, Information Technology</b>Ganpat University, Kherva, completed.</li></ul></div>
+<div><h3>Certificates</h3><ul class="facts"><li><b>Python Programming</b></li><li><b>Frontend Web Development</b></li></ul></div>
+<div><h3>Languages</h3><ul class="facts"><li><b>Gujarati, Hindi and English</b></li></ul></div></div>
+</div></section>
+</main>
 
-  <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">A</span><span>Ayush<span class="brand-dot">.</span></span></a><span>Designed & built by Ayush Limbachiya</span><a href="#home" class="back-top">BACK TO TOP ↑</a><span class="copyright">© <span id="year"></span> AYUSH LIMBACHIYA</span></div></footer>
-</body>
-</html>
+<style>
+.end{background:var(--madder);color:var(--rose)}.mail{display:block;font:700 clamp(23px,5.1vw,70px)/1.15 var(--serif);margin:clamp(28px,4vw,52px) 0 26px;overflow-wrap:anywhere;text-decoration-thickness:1px;text-underline-offset:.16em}footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:clamp(56px,8vw,110px);font-size:15px}
+</style>
+<section class="band end" id="contact"><div class="in"><h2>Have something to build?</h2><p class="lead" style="margin-top:20px">I’m open to projects, collaborations and developer roles.</p>
+<a class="mail" href="mailto:ayushlimbachiya978@gmail.com">ayushlimbachiya978@gmail.com</a>
+<div class="row"><button class="btn gold" id="copy" aria-live="polite">Copy email</button><a class="btn" href="https://github.com/ayush-limbachiya" target="_blank" rel="noopener">GitHub</a></div>
+<footer><span>Ayush Limbachiya, Unjha, Gujarat</span><a href="#top">Back to top</a></footer></div></section>
+
+<script>{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+
+/* ---------- Hero tilt and tech strip ---------- */
+document.querySelector('.hero').addEventListener('pointermove',e=>{if(calm||e.pointerType=='touch')return;$('tilt').style.setProperty('--x',(e.clientX/innerWidth-.5).toFixed(3));$('tilt').style.setProperty('--y',(e.clientY/innerHeight-.5).toFixed(3))});
+$('tech').innerHTML=['Python','Django','PostgreSQL','FastAPI','React','JavaScript','Tailwind CSS','SQLAlchemy','SQLite','Streamlit','pandas','SciPy'].map(x=>`<span>${x}</span>`).join('').repeat(4);
+
+/* ---------- HMS role views (sample data) ---------- */
+const visits=[{n:'Aminata K.',t:'Ultrasound, abdomen',w:'Fri 8 Jan, 09:30',p:450,s:1},{n:'Mohamed S.',t:'Full blood count',w:'Fri 8 Jan, 10:00',p:180},{n:'Isatu B.',t:'Consultation',w:'Fri 8 Jan, 10:45',p:250},{n:'Joseph C.',t:'Chest X-ray',w:'Fri 8 Jan, 11:15',p:380,s:1}];
+const roles={Patient:{by:'Email',id:'aminata@example.com',h:'My appointments'},Reception:{by:'Username',id:'frontdesk',h:'Friday’s bookings'},Radiologist:{by:'Username',id:'radiology',h:'Scans to report'}};
+let role='Reception';
+const show=()=>{const r=roles[role];
+ $('roles').innerHTML=Object.keys(roles).map(k=>`<button role="tab" id="r-${k}" aria-selected="${k==role}" data-r="${k}">${k}</button>`).join('');
+ const list=visits.map((v,i)=>[v,i]).filter(([v,i])=>role=='Reception'||(role=='Patient'?i==0:v.s));
+ $('screen').innerHTML=`<div class="sign"><span>${r.by}</span><b>${r.id}</b></div><h3>${r.h}</h3>`+list.map(([v,i],n)=>`<div class="visit ${v.off?'off':''}" style="animation-delay:${n*50}ms"><div><b>${role=='Patient'?v.t:v.n}</b><small>${role=='Patient'?'':v.t+', '}${v.w}</small></div><small>${v.off?'Cancelled':role=='Radiologist'?'Waiting':'SLE '+v.p}</small>${role=='Reception'?`<button data-i="${i}">${v.off?'Undo':'Cancel'}</button>`:''}</div>`).join('')};
+$('roles').onclick=e=>{const b=e.target.closest('button');if(b){role=b.dataset.r;show();$('r-'+role).focus()}};
+$('screen').onclick=e=>{const b=e.target.closest('button');if(b){const i=b.dataset.i;visits[i].off=!visits[i].off;show();document.querySelector(`[data-i="${i}"]`).focus()}};
+show();
+
+/* ---------- SentinelX link screening, ported from backend/app/analyzer.py ---------- */
+const screenUrl=raw=>{let c=raw.trim(),u;if(!/^[a-z][a-z0-9+.-]*:\/\//i.test(c))c='https://'+c;
+ try{u=new URL(c);if(!/^https?:$/.test(u.protocol)||!u.hostname)throw 0}catch{return{score:0,verdict:'Not a valid link',flags:['This could not be read as a web address.']}}
+ const h=u.hostname,f=[],add=(k,s)=>k&&f.push(s);
+ add(u.protocol!='https:','It does not use HTTPS.');add(u.username||u.password,'It hides a username or password in the address.');add(/(^|\.)xn--/.test(h),'The name uses punycode, which can imitate another site.');
+ add(/^\d+(\.\d+){3}$|^\[/.test(h),'It points to a bare IP address, not a domain.');add(h.length>45,'The hostname is unusually long.');add(h.split('.').length>4,'It has many subdomains.');
+ add(/@|%40/i.test(c),'It contains an @ symbol.');add(/(login|verify|password|wallet|account|update|secure)/i.test(u.pathname+u.search),'The path uses login or account wording.');
+ const score=Math.min(100,f.length*18);return{score,flags:f,verdict:score>=36?'Suspicious':f.length?'Caution':'No obvious flags'}};
+let cnt=0;const check=()=>{const v=$('url').value;if(!v.trim())return $('url').focus();const r=screenUrl(v),me=++cnt,from=+$('risk').textContent,s=performance.now();
+ $('verdict').textContent=r.verdict;$('bar').style.width=r.score+'%';$('flags').innerHTML=(r.flags.length?r.flags:['None of the eight rules matched.']).map(x=>`<li>${esc(x)}</li>`).join('');
+ const tick=n=>{if(me!=cnt)return;const k=calm?1:Math.min(1,Math.max(0,(n-s)/600));$('risk').textContent=Math.round(from+(r.score-from)*(1-(1-k)**3));if(k<1)requestAnimationFrame(tick)};tick(s)};
+const ex={'A safe-looking link':'https://github.com/ayush-limbachiya','A hidden destination':'https://google.com@login.example.net/verify','Too many subdomains':'http://secure.bank.login.account.example.com/update'};
+$('try').innerHTML=Object.keys(ex).map(k=>`<button type="button">${k}</button>`).join('');$('try').onclick=e=>{if(ex[e.target.textContent]){$('url').value=ex[e.target.textContent];check()}};
+$('sxf').onsubmit=e=>{e.preventDefault();check()};check();
+
+/* ---------- Peeking simulation: 100 users per variant per day, 14 days, 10% rate, alpha 0.05 ---------- */
+const N=400;$('dots').innerHTML='<i></i>'.repeat(N);const dots=[...$('dots').children];
+const make=()=>Array.from({length:N},()=>{let a=0,b=0,first=0,sig=false;for(let d=1;d<=14;d++){for(let i=0;i<100;i++){a+=Math.random()<.1;b+=Math.random()<.1}const n=d*100,p=(a+b)/(2*n),se=Math.sqrt(p*(1-p)*2/n);sig=se>0&&Math.abs(b-a)/n/se>1.959964;if(sig&&!first)first=d}return{first,sig}});
+let sim=make(),timer=0;const pc=n=>(n/N*100).toFixed(1).replace('.0','')+'%';
+const at=d=>{let c=0;sim.forEach((x,i)=>{const h=x.first&&x.first<=d;c+=!!h;dots[i].className=h?'hit':''});$('day').textContent=`Day ${d} of 14: ${c} of ${N} falsely called a winner`;$('peek').textContent=pc(c);$('once').textContent=d==14?pc(sim.filter(x=>x.sig).length):'…'};
+const play=()=>{clearInterval(timer);if(calm)return at(14);let d=0;const s=()=>{at(++d);if(d>=14)clearInterval(timer)};s();timer=setInterval(s,260)};
+at(14);$('run').onclick=()=>{sim=make();play()};
+const once=new IntersectionObserver(e=>{if(e[0].isIntersecting){once.disconnect();play()}},{threshold:.4});once.observe($('dots'));
+
+/* ---------- Skills: name, then the projects that use it ---------- */
+const proj=['HMS','SentinelX','A/B testing'];
+const groups=[
+['Backend','<path d="M6 8h28v9H6zM6 23h28v9H6zM12 12.5h.1M12 27.5h.1M18 12.5h10M18 27.5h10"/>',[['Python',0,1,2],['Django',0],['FastAPI',1]]],
+['Frontend','<path d="M5 7h30v26H5zM5 14h30M16 19l-4 4 4 4M24 19l4 4-4 4"/>',[['React and JavaScript',1],['HTML and CSS',0,1],['Tailwind CSS',1]]],
+['Database','<path d="M7 10c0-6 26-6 26 0s-26 6-26 0v20c0 6 26 6 26 0V10M7 20c0 6 26 6 26 0"/>',[['PostgreSQL',0,1],['SQLite',1,2],['SQLAlchemy',1]]],
+['Data and statistics','<path d="M6 5v29h29M12 27l7-8 6 5 9-13"/>',[['pandas',2],['SciPy',2],['Streamlit',2]]]];
+let chosen=-1;
+$('sk').innerHTML=groups.map(([g,i,l])=>`<div class="group"><svg viewBox="0 0 40 40" aria-hidden="true">${i}</svg><h3>${g}</h3><ul>${l.map(([n,...p])=>`<li data-p="${p}"><b>${n}</b><small>${p.map(x=>proj[x]).join(', ')}</small></li>`).join('')}</ul></div>`).join('');
+$('pick').innerHTML=['All',...proj].map((n,i)=>`<button type="button" data-k="${i-1}">${n}</button>`).join('');
+const filter=()=>{for(const b of $('pick').children)b.setAttribute('aria-pressed',+b.dataset.k==chosen);for(const l of $('sk').querySelectorAll('li')){const h=l.dataset.p.split(',').includes(String(chosen));l.className=chosen<0?'':h?'yes':'no'}};
+$('pick').onclick=e=>{const b=e.target.closest('button');if(b){chosen=+b.dataset.k;filter()}};filter();
+
+$('copy').onclick=async()=>{const b=$('copy');try{await navigator.clipboard.writeText('ayushlimbachiya978@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address above to copy'}setTimeout(()=>b.textContent='Copy email',2200)};
+const hot=window.claude?.hot;hot?.snapshot(()=>({u:$('url').value,role}));hot?.ready?.(d=>{if(d?.u){$('url').value=d.u;check()}if(roles[d?.role]){role=d.role;show()}});
+}</script></body></html>
